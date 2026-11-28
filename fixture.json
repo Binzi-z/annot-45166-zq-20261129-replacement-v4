@@ -1,0 +1,32 @@
+{
+  "requests": [
+    0,
+    1,
+    2
+  ],
+  "generations": [
+    1,
+    1,
+    2
+  ],
+  "returns": [
+    "done",
+    "canceled",
+    "ack"
+  ],
+  "window": 3,
+  "bindings": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ]
+}
